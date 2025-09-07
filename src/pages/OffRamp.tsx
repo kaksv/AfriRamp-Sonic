@@ -12,6 +12,7 @@ const POLL_INTERVAL = 5000; // 5 seconds
       1: '0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48', //Eth mainnet
       8453: '0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913', //Base mainnet
       42220: '0xcebA9300f2b948710d2653dD7B07f33A8B32118C', //Celo mainnet
+      416: '0x29219dd400f2Bf60E5a23d13Be72B486D4038894', //Sonic Mainnet
       //testnetworks
       84532: '0x036CbD53842c5426634e7929541eC2318f3dCF7e', //Base testnet
       11155111: '0x1c7D4B196Cb0C7B01d743Fbc6116a902379C7238', //Eth testnet
@@ -306,6 +307,7 @@ export default function OffRamp() {
       case 42220: return 'Celo Mainnet';
       case 44787: return 'Celo Alfajores';
       case 1135: return 'Lisk';
+      case 146: return 'Sonic';
       default: return `Network (${chainId})`;
     }
   };
